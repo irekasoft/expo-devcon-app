@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "expo-devcon-app",
-    "slug": "expo-devcon-app",
+    "name": "DevCon App",
+    "slug": "devcon-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "expodevconapp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "devcon-app", // devcon-app://asdfasdf
+    "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
